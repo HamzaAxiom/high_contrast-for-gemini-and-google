@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "True Dark Mode for Google & Gemini",
+  "version": "1.0",
+  "description": "Changes the background of Google AI Search and Gemini to pure black for better contrast and eye comfort.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/search*",
+        "https://www.google.com/search?*",
+        "https://gemini.google.com/*"
+      ],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "permissions": []
+}

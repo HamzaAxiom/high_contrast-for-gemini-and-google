@@ -1,0 +1,34 @@
+/* 
+ * True Dark Mode - Variable Override Approach
+ * This turns the background pure black by redefining the theme's colors.
+ * It keeps the UI intact while removing the "grey trash".
+ */
+
+:root, html, body {
+    /* Google Search AI Variables */
+    --xhUGwc: #000000 !important; /* Main background */
+    --DEeStf: #000000 !important; /* Secondary background */
+    --ZEpPmd: #000000 !important; /* Surface background */
+    --cIehld: #000000 !important;
+    
+    /* Global Google/Gemini Material 3 Variables */
+    --gm3-sys-color-surface: #000000 !important;
+    --gm3-sys-color-surface-container: #000000 !important;
+    --gm3-sys-color-surface-container-low: #000000 !important;
+    --gm3-sys-color-surface-container-lowest: #000000 !important;
+    --gm3-sys-color-surface-container-high: #000000 !important;
+    --gm3-sys-color-surface-container-highest: #000000 !important;
+    --gm3-sys-color-background: #000000 !important;
+    --gm3-sys-color-surface-dim: #000000 !important;
+}
+
+/* Ensure the main structural elements respect the black background */
+html, body, main, header, aside, [role="main"], [role="navigation"] {
+    background-color: #000000 !important;
+    background: #000000 !important;
+}
+
+/* Force pure black on Gemini specific containers that might bypass vars */
+.chat-container, .conversation-container, .side-nav {
+    background-color: #000000 !important;
+}
