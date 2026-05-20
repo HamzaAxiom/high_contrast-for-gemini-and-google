@@ -11,7 +11,7 @@
     --ZEpPmd: #000000 !important; /* Surface background */
     --cIehld: #000000 !important;
     
-    /* Global Google/Gemini Material 3 Variables */
+    /* Global Google Material 3 Variables */
     --gm3-sys-color-surface: #000000 !important;
     --gm3-sys-color-surface-container: #000000 !important;
     --gm3-sys-color-surface-container-low: #000000 !important;
@@ -26,9 +26,4 @@
 html, body, main, header, aside, [role="main"], [role="navigation"] {
     background-color: #000000 !important;
     background: #000000 !important;
-}
-
-/* Force pure black on Gemini specific containers that might bypass vars */
-.chat-container, .conversation-container, .side-nav {
-    background-color: #000000 !important;
 }
