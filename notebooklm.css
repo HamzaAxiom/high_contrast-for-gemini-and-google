@@ -1,0 +1,81 @@
+/* 
+ * True Dark Mode for NotebookLM
+ * Turns the background pure black by redefining CSS theme variables
+ * and overriding structural container styles.
+ */
+
+:root, html, body {
+    /* Angular Material 3 CSS Variables */
+    --mat-sys-background: #000000 !important;
+    --mat-sys-surface: #000000 !important;
+    --mat-sys-surface-dim: #000000 !important;
+    --mat-sys-surface-container: #000000 !important;
+    --mat-sys-surface-container-low: #000000 !important;
+    --mat-sys-surface-container-lowest: #000000 !important;
+    --mat-sys-surface-container-high: #000000 !important;
+    --mat-sys-surface-container-highest: #000000 !important;
+    
+    /* MDC Web Theming */
+    --mdc-theme-background: #000000 !important;
+    --mdc-theme-surface: #000000 !important;
+    
+    /* Google Material 3 Variables */
+    --gm3-sys-color-background: #000000 !important;
+    --gm3-sys-color-surface: #000000 !important;
+    --gm3-sys-color-surface-dim: #000000 !important;
+    --gm3-sys-color-surface-container: #000000 !important;
+    --gm3-sys-color-surface-container-low: #000000 !important;
+    --gm3-sys-color-surface-container-lowest: #000000 !important;
+    --gm3-sys-color-surface-container-high: #000000 !important;
+    --gm3-sys-color-surface-container-highest: #000000 !important;
+}
+
+/* Ensure structural elements are pure black and don't use grey/gradient backgrounds */
+html,
+body,
+labs-tailwind-root,
+.app-body,
+notebook,
+notebook-header,
+.notebook-header-container,
+page-header,
+.tab-container,
+mat-tab-group,
+.mat-mdc-tab-group,
+.mat-mdc-tab-body-wrapper,
+mat-tab-body,
+.mat-mdc-tab-body,
+.mat-mdc-tab-body-content,
+chat-panel,
+.chat-panel-content,
+chat-panel-header,
+omnibar,
+.omnibar-container,
+query-box,
+.query-box,
+.input-group,
+.message-container,
+footer,
+.footer {
+    background-color: #000000 !important;
+    background-image: none !important;
+    background: #000000 !important;
+}
+
+/* Ensure query box input wrapper is black */
+.query-box-input-wrapper {
+    background-color: #000000 !important;
+    background: #000000 !important;
+}
+
+/* Ensure the text inputs/textareas are styled correctly with transparent backgrounds */
+textarea.query-box-input {
+    background-color: transparent !important;
+    background: transparent !important;
+    color: var(--mat-sys-on-surface, #ffffff) !important;
+}
+
+/* Override cover images and customizing banners to not conflict with black theme */
+.cover-image {
+    background-color: #000000 !important;
+}
