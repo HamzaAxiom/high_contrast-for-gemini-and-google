@@ -4,7 +4,9 @@
  * and overriding structural container styles.
  */
 
-:root, html, body {
+:root,
+html,
+body {
     /* Angular Material 3 CSS Variables */
     --mat-sys-background: #000000 !important;
     --mat-sys-surface: #000000 !important;
@@ -14,11 +16,20 @@
     --mat-sys-surface-container-lowest: #000000 !important;
     --mat-sys-surface-container-high: #000000 !important;
     --mat-sys-surface-container-highest: #000000 !important;
-    
+
+    /* Redefine text/icon colors to be pure white */
+    --mat-sys-on-surface: #ffffff !important;
+    --mat-sys-on-surface-variant: #ffffff !important;
+    --mat-sys-on-background: #ffffff !important;
+    --mat-sys-on-primary-container: #ffffff !important;
+    --mat-sys-on-secondary-container: #ffffff !important;
+    --mat-sys-on-tertiary-container: #ffffff !important;
+
     /* MDC Web Theming */
     --mdc-theme-background: #000000 !important;
     --mdc-theme-surface: #000000 !important;
-    
+    --mdc-theme-text-primary-on-background: #ffffff !important;
+
     /* Google Material 3 Variables */
     --gm3-sys-color-background: #000000 !important;
     --gm3-sys-color-surface: #000000 !important;
@@ -28,7 +39,50 @@
     --gm3-sys-color-surface-container-lowest: #000000 !important;
     --gm3-sys-color-surface-container-high: #000000 !important;
     --gm3-sys-color-surface-container-highest: #000000 !important;
+
+    /* Google Material 3 Text Variables */
+    --gm3-sys-color-on-surface: #ffffff !important;
+    --gm3-sys-color-on-surface-variant: #ffffff !important;
+    --gm3-sys-color-on-background: #ffffff !important;
+    --gm3-sys-color-on-primary-container: #ffffff !important;
+    --gm3-sys-color-on-secondary-container: #ffffff !important;
+    --gm3-sys-color-on-tertiary-container: #ffffff !important;
 }
+
+/* Force all text elements, headers, links, paragraphs, and list items to be pure white */
+p,
+span,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+a,
+label,
+input,
+textarea,
+button,
+td,
+th {
+    color: #ffffff !important;
+}
+
+/* Ensure Google material icons and SVGs are also pure white or inherit white color */
+.material-icons,
+.material-symbols-outlined,
+mat-icon,
+.mat-icon,
+svg:not([fill="none"]) {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+}
+
+svg path {
+    stroke: #ffffff;
+}
+
 
 /* Ensure structural elements are pure black and don't use grey/gradient backgrounds */
 html,
